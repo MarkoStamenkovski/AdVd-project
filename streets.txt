@@ -1,0 +1,84 @@
+Bulevar Partizanski Odredi;Skopje
+Bulevar Sveti Kliment Ohridski;Skopje
+Kuzman Josifoski-Pitu;Skopje
+Mitropolit Teodosij Gologanov;Skopje
+Bulevar Aleksandar Makedonski;Skopje
+Ulica Skupi;Skopje
+Kej 13-ti Noemvri;Skopje
+Nikola Karev;Skopje
+Partizanska;Skopje
+Vojvoda Vasil Chakalarov;Skopje
+Shirok Sokak;Bitola
+1st May Boulevard;Bitola
+Vasko Karangelevski;Bitola
+Partizanska;Bitola
+Dimche Lahchanski;Bitola
+Stefan Naumov-Stiv;Bitola
+Prilepska;Bitola
+Bulevar Turistichka;Ohrid
+Kej Makedonija;Ohrid
+Makedonski Prosvetiteli;Ohrid
+Biljanini Izvori;Ohrid
+7-mi Noemvri;Ohrid
+Car Samoil;Ohrid
+Jane Sandanski;Ohrid
+Blagoja Toska;Tetovo
+Ilindenska;Tetovo
+Vidoe Smilevski Bato;Tetovo
+Boris Kidrich;Tetovo
+Dervish Cara;Tetovo
+29-ti Noemvri;Tetovo
+Treta Makedonska Udarna Brigada;Kumanovo
+11-ti Oktomvri;Kumanovo
+Blagoj Gjorev;Veles
+Panko Brashnar;Veles
+Ilindenska No. 88;Kavadarci
+7-mi Septemvri No. 14;Kavadarci
+Shirok Sokak No. 2;Kavadarci
+Marshal Tito No. 31;Kavadarci
+Zapadni Varijanti No. 5;Kavadarci
+Blazo Aleksoc No. 12;Kavadarci
+Industrijska No. 101;Kavadarci
+Moso Pijade No. 4;Kavadarci
+Dimkata Angelov Gaberot No. 19;Kavadarci
+Metodija Andonov Cento No. 6;Kavadarci
+Marshal Tito No. 24;Shtip
+Partizanska No. 10;Shtip
+Vancho Prke No. 6;Shtip
+Goce Delchev No. 51;Shtip
+Jane Sandanski No. 8;Shtip
+Bulevar JNA No. 15;Shtip
+Braka Miladinovci No. 33;Shtip
+Radishanska No. 2;Shtip
+Krste Misirkov No. 19;Shtip
+Slavcho Stojmenski No. 7;Shtip
+Prilepski Braniteli No. 11;Prilep
+Kej 1-vi Maj No. 30;Prilep
+Aleksandar Makedonski No. 92;Prilep
+Kuzman Josifoski-Pitu No. 7;Prilep
+Sotir Gjorgjioski No. 15;Prilep
+Mirche Acev No. 22;Prilep
+Pitu Guli No. 41;Prilep
+Boris Kidrich No. 5;Prilep
+Marko Cepenkov No. 12;Prilep
+Stevan Afanazdioski No. 3;Prilep
+Bracha Ginoski No. 55;Gostivar
+Panche Popovski No. 11;Gostivar
+Jivko Brajkovski No. 4;Gostivar
+Goce Delchev No. 76;Gostivar
+Bulevar Goce Delchev No. 10;Gostivar
+Major Chede Filipovski No. 28;Gostivar
+Ilindenska No. 144;Gostivar
+Kej Vardar No. 2;Gostivar
+Svetozar Peposki No. 8;Gostivar
+Nikola Karev No. 17;Gostivar
+Bulevar Marshal Tito No. 44;Strumica
+Leninova No. 21;Strumica
+Goce Delchev No. 102;Strumica
+Balkan No. 8;Strumica
+Vasil Surchev No. 15;Strumica
+Geras Cunev No. 33;Strumica
+Bratstvo Edinstvo No. 12;Strumica
+Blagoj Janko No. 7;Strumica
+Sando Masev No. 19;Strumica
+Dimitar Vlahov No. 4;Strumica

@@ -1,0 +1,363 @@
+make,name,category_name,doors,transmission,daily_rate,fuel_type
+Aprilia,RS 660,Naked,2,Manual,52.96,Gasoline
+Aprilia,Tuono 660,Naked,2,Manual,57.78,Gasoline
+Aprilia,RS 125,Racing,2,Manual,21.64,Gasoline
+Aprilia,Shiver 900,Naked,2,Manual,67.42,Gasoline
+Aprilia,Tuono 1100,Naked,2,Manual,96.34,Gasoline
+Benelli,TNT 125,Sport,2,Manual,6.02,Gasoline
+Benelli,TNT 250,Sport,2,Manual,8.43,Gasoline
+Benelli,TNT 300,Sport,2,Manual,9.64,Gasoline
+Benelli,TNT 600i,Sport,2,Manual,19.28,Gasoline
+Benelli,TNT 899,Sport,2,Manual,28.92,Gasoline
+Benelli,TRK 251,Adventure,2,Manual,10.84,Gasoline
+Benelli,TRK 502,Adventure,2,Manual,16.87,Gasoline
+Benelli,Leoncino 500,Cruiser,2,Manual,15.66,Gasoline
+BMW,G 310 GS,Adventure,2,Manual,14.46,Gasoline
+BMW,G 310 R,Roadster,2,Manual,12.05,Gasoline
+BMW,F 850 GS,Adventure,2,Manual,28.92,Gasoline
+BMW,F 850 GS Adventure,Adventure,2,Manual,38.55,Gasoline
+BMW,R 1250 GS,Adventure,2,Manual,57.83,Gasoline
+BMW,R 1250 RT,Cruiser,2,Manual,67.47,Gasoline
+BMW,S 1000 RR,Superbike,2,Manual,77.11,Gasoline
+BMW,S 1000 R,Roadster,2,Manual,57.83,Gasoline
+Brixton Motorcycles,Cromwell 125,Cafe Racer,1,Manual,7.23,Gasoline
+Brixton Motorcycles,BX 150,Bobber,2,Manual,6.02,Gasoline
+Brixton Motorcycles,Crossfire 500,Scrambler,2,Manual,16.87,Gasoline
+Brixton Motorcycles,Crossfire 500 X,Cafe Racer,2,Manual,18.07,Gasoline
+Brixton Motorcycles,Sunray 500,Cruiser,2,Manual,19.28,Gasoline
+Buell Motorcycle Company,Blast,Naked,1,Manual,21.69,Gasoline
+Buell Motorcycle Company,Lightning,Sportbike,1,Manual,48.19,Gasoline
+Buell Motorcycle Company,Ulysses,Adventure touring,2,Manual,62.65,Gasoline
+Buell Motorcycle Company,XB9R Firebolt,Naked,1,Manual,53.01,Gasoline
+Buell Motorcycle Company,XB12S Lightning,Sportbike,1,Manual,57.83,Gasoline
+Cagiva,Raptor 125,Naked,1,Manual,7.23,Gasoline
+Cagiva,Mito 125,Sportbike,1,Manual,6.02,Gasoline
+Cagiva,Elefant 900,Adventure touring,2,Manual,38.55,Gasoline
+Cagiva,V-Raptor 1000,Superbike,1,Manual,48.19,Gasoline
+Cagiva,Gran Canyon 1100,Adventure touring,2,Manual,53.01,Gasoline
+CCM,Spitfire 650,Naked,1,Manual,57.83,Gasoline
+CCM,GP450R,Supermoto,1,Manual,48.19,Gasoline
+CCM,Interceptor 900,Adventure touring,2,Manual,72.29,Gasoline
+CCM,Storm 1200,Adventure touring,2,Manual,96.39,Gasoline
+CFMOTO,300NK,Naked,1,Manual,11.04,Gasoline
+CFMOTO,650NK,Naked,1,Manual,20.67,Gasoline
+CFMOTO,650MT,Adventure,2,Manual,25.49,Gasoline
+CFMOTO,650GT,Sport-touring,2,Manual,26.94,Gasoline
+Confederate,Hellcat,Cruiser,1,Manual,220.0,Gasoline
+Confederate,Wraith,Roadster,1,Manual,200.0,Gasoline
+Confederate,X132 Hellcat Combat Fighter,Fighter,1,Manual,400.0,Gasoline
+Daelim,VL 125,Cruiser,1,Manual,6.24,Gasoline
+Daelim,V125 FI,Scooter,1,Automatic,6.75,Gasoline
+Daelim,NS 250 FI,Naked,1,Manual,11.52,Gasoline
+Daelim,Roadwin 250,Adventure,1,Manual,12.48,Gasoline
+Ducati,Panigale V4,Sports,1,Manual,132.1,Gasoline
+Ducati,Diavel,Cruiser,1,Automatic,124.87,Gasoline
+Ducati,Scrambler 800,Standard,2,Manual,45.25,Gasoline
+Ducati,Monster,Naked,1,Manual,62.41,Gasoline
+Ducati,Multistrada V4,Adventure,2,Manual,103.52,Gasoline
+Harley-Davidson,Nightster,Cruiser,1,Manual,84.29,Gasoline
+Harley-Davidson,Sportster S,Cruiser,1,Manual,90.55,Gasoline
+Harley-Davidson,Road Glide Special,Tourer,1,Automatic,195.13,Gasoline
+Harley-Davidson,Street Glide Special,Tourer,1,Automatic,180.67,Gasoline
+Harley-Davidson,PAN America 1250,Adventure,2,Manual,118.02,Gasoline
+Harley-Davidson,Fat Bob,Cruiser,1,Manual,98.75,Gasoline
+Harley-Davidson,Fat Boy,Cruiser,1,Manual,118.02,Gasoline
+Harley-Davidson,Heritage Classic,Cruiser,2,Manual,128.14,Gasoline
+Honda,CBR250R,Sport,2,Manual,6.99,Gasoline
+Honda,CB350R,Standard,2,Manual,8.92,Gasoline
+Honda,Hness CB350,Standard,2,Manual,7.95,Gasoline
+Honda,CB Shine,Standard,2,Manual,3.13,Gasoline
+Honda,Activa 125,Scooter,2,Automatic,2.99,Gasoline
+Husqvarna,Vitpilen 401,Naked,2,Manual,15.66,Gasoline
+Husqvarna,Svartpilen 401,Adventure,2,Manual,16.14,Gasoline
+Husqvarna,701 Supermoto,Supermoto,1,Manual,31.33,Gasoline
+Husqvarna,701 Enduro,Enduro,1,Manual,36.14,Gasoline
+Indian,Chief Dark Horse,Cruiser,2,Manual,1.11,Gasoline
+Indian,Chief Bobber Dark Horse,Cruiser,2,Manual,1.16,Gasoline
+Indian,Challenger Dark Horse,Cruiser,2,Manual,1.25,Gasoline
+Indian,FTR 1200 S,Standard,1,Manual,0.96,Gasoline
+Indian,Scout Bobber,Standard,2,Manual,0.72,Gasoline
+Kawasaki,Ninja 300,Sports,2,Manual,16.53,Gasoline
+Kawasaki,Ninja 400,Sports,2,Manual,25.01,Gasoline
+Kawasaki,Ninja 650,Sports,2,Manual,32.05,Gasoline
+Kawasaki,Z900,Naked,2,Manual,43.9,Gasoline
+Kawasaki,Z H2,Naked,2,Manual,110.94,Gasoline
+Kawasaki,Vulcan S,Cruiser,2,Manual,33.49,Gasoline
+KTM,125 Duke,Naked,1,Manual,8.58,Gasoline
+KTM,200 Duke,Naked,1,Manual,9.25,Gasoline
+KTM,250 Duke,Naked,1,Manual,10.6,Gasoline
+KTM,390 Duke,Naked,1,Manual,14.94,Gasoline
+KTM,RC 200,Sport,1,Manual,9.88,Gasoline
+KTM,RC 390,Sport,1,Manual,15.9,Gasoline
+KTM,390 Adventure,Adventure,2,Manual,17.35,Gasoline
+KTM,790 Adventure,Adventure,2,Manual,26.51,Gasoline
+Kymco,Agility 125,Scooter,1,Automatic,3.61,Gasoline
+Kymco,Downtown 300i,Scooter,2,Automatic,7.23,Gasoline
+Kymco,K-XCT 300,Adventure,2,Automatic,7.71,Gasoline
+Kymco,AK 550,Sport,2,Manual,12.05,Gasoline
+Leonart,Daytona 125,Naked,1,Manual,5.06,Gasoline
+Leonart,Gran Turismo 300,Sport,1,Manual,7.23,Gasoline
+Leonart,Cafe Racer 500,Cafe Racer,1,Manual,9.64,Gasoline
+Leonart,Scrambler 650,Scrambler,1,Manual,12.05,Gasoline
+Lambretta,V125,Scooter,1,Automatic,3.86,Gasoline
+Lambretta,V200,Scooter,1,Automatic,4.82,Gasoline
+Lifan,LF125S,Scooter,1,Automatic,2.41,Gasoline
+Lifan,LF200GY,Scooter,1,Automatic,3.37,Gasoline
+Lifan,LF250K,Adventure,1,Manual,4.82,Gasoline
+Lifan,LF250GY-3,Sport,1,Manual,4.82,Gasoline
+Mahindra,Mojo 300,Naked,2,Manual,10.02,Gasoline
+Mahindra,Xpulse 200,Standard,2,Manual,6.22,Gasoline
+Mahindra,Gusto 125,Standard,2,Manual,3.37,Gasoline
+Mahindra,Duro DZire,Standard,2,Manual,2.65,Gasoline
+Mahindra,Centuro 100,Standard,2,Manual,2.61,Gasoline
+Moto Guzzi,V85 TT,Standard,2,Manual,74.22,Gasoline
+Moto Guzzi,V9 Bobber,Cruiser,2,Manual,65.54,Gasoline
+Moto Guzzi,V9 Roamer,Cruiser,2,Manual,64.1,Gasoline
+Moto Guzzi,Audace,Cruiser,2,Manual,71.33,Gasoline
+Moto Guzzi,Eldorado,Cruiser,2,Manual,84.34,Gasoline
+Moto Guzzi,MGX-21,Cruiser,2,Automatic,120.0,Gasoline
+MV Agusta,F3 800 RR,Supersport,2,Manual,91.08,Gasoline
+MV Agusta,Brutale 1000 RR,Naked,2,Manual,122.41,Gasoline
+MV Agusta,Turismo Veloce Lusso,Sport touring,2,Manual,109.88,Gasoline
+MV Agusta,Dragster RR,Naked,2,Manual,101.69,Gasoline
+MV Agusta,Superveloce 800,Cafe racer,2,Manual,99.76,Gasoline
+Norton,Commando 961 Café Racer,Café racer,2,Manual,101.16,Gasoline
+Norton,Commando 961 Sport,Sports bike,2,Manual,101.16,Gasoline
+Norton,Atlas,Adventure bike,2,Manual,158.99,Gasoline
+Norton,V4SV,Superbike,2,Manual,173.45,Gasoline
+Piaggio,Aprilia SR160,Scooter,2,Automatic,6.02,Gasoline
+Piaggio,Aprilia RS150,Sports bike,2,Manual,7.47,Gasoline
+Piaggio,Aprilia Tuono 660,Naked bike,2,Manual,15.18,Gasoline
+Piaggio,Vespa VX125,Scooter,2,Automatic,5.54,Gasoline
+Piaggio,Vespa GTS300,Scooter,2,Automatic,10.36,Gasoline
+Royal Enfield,Bullet 350,Cruiser,2,Manual,7.08,Gasoline
+Royal Enfield,Bullet 500,Cruiser,2,Manual,9.49,Gasoline
+Royal Enfield,Meteor 350,Cruiser,2,Manual,7.95,Gasoline
+Royal Enfield,Himalayan,Adventure bike,2,Manual,10.6,Gasoline
+Royal Enfield,Interceptor 650,Cafe racer,2,Manual,13.45,Gasoline
+Royal Enfield,Continental GT 650,Cafe racer,2,Manual,14.41,Gasoline
+Royal Enfield,Super Meteor 650,Cruiser,2,Manual,16.82,Gasoline
+Suzuki,Gixxer SF 250,Naked bike,2,Manual,8.14,Gasoline
+Suzuki,Gixxer 250,Street bike,2,Manual,6.7,Gasoline
+Suzuki,Intruder 150,Cruiser,2,Manual,5.54,Gasoline
+Suzuki,Access 125,Scooter,2,Automatic,3.25,Gasoline
+Suzuki,Burgman Street 125,Scooter,2,Automatic,3.77,Gasoline
+SYM,Joymax Z 300,Maxi-Scooter,2,Automatic,15.66,Gasoline
+SYM,Maxsym 400i,Maxi-Scooter,2,Automatic,21.69,Gasoline
+SYM,Joyride 125,Scooter,2,Automatic,5.3,Gasoline
+SYM,Fiddle III 125,Scooter,2,Automatic,4.58,Gasoline
+SYM,HD 200,Naked Bike,2,Manual,7.23,Gasoline
+Triumph,Rocket 3 R,Cruiser,2,Manual,97.32,Gasoline
+Triumph,Speed Triple 1200 RR,Naked,1,Manual,86.51,Gasoline
+Triumph,Trident 660,Naked,2,Manual,35.9,Gasoline
+Triumph,Tiger 900 GT Pro,Adventure,2,Manual,72.24,Gasoline
+Triumph,Tiger 850 Sport,Adventure,2,Manual,57.59,Gasoline
+Triumph,Speed Twin 900,Naked,2,Manual,40.92,Gasoline
+Triumph,Bonneville T100,Cruiser,2,Manual,46.7,Gasoline
+Triumph,Bonneville T120,Cruiser,2,Manual,53.45,Gasoline
+Vespa,Primavera,Scooter,2,Automatic,6.36,Gasoline
+Vespa,Sprint,Scooter,2,Automatic,5.54,Gasoline
+Vespa,GTS 300,Scooter,2,Automatic,8.43,Gasoline
+Vespa,946,Scooter,2,Automatic,7.95,Gasoline
+Vespa,Elettrica,Scooter,2,Automatic,5.3,Electric
+Yamaha,R1,Sportbike,1,Manual,96.39,Gasoline
+Yamaha,MT-09,Naked,1,Manual,40.96,Gasoline
+Yamaha,R3,Sportbike,1,Manual,26.51,Gasoline
+Yamaha,FZ-25,Naked,1,Manual,16.87,Gasoline
+Yamaha,XSR155,Retro,1,Manual,9.64,Gasoline
+Beta,RR 350 2-Stroke,Enduro,1,Manual,60.24,Gasoline
+Beta,RR 250 2-Stroke,Enduro,1,Manual,53.01,Gasoline
+Beta,RR 125 2-Stroke,Enduro,1,Manual,38.55,Gasoline
+Beta,RR 390 4-Stroke,Enduro,1,Manual,67.47,Gasoline
+Beta,RR 250 4-Stroke,Enduro,1,Manual,57.83,Gasoline
+Beta,RR 125 4-Stroke,Enduro,1,Manual,40.96,Gasoline
+Beta,Alp 200,Dual-sport,2,Manual,50.6,Gasoline
+Beta,Alp 125,Dual-sport,2,Manual,38.55,Gasoline
+GasGas,MC 250F,Enduro,1,Manual,53.01,Gasoline
+GasGas,MC 350F,Enduro,1,Manual,62.65,Gasoline
+GasGas,MC 450F,Enduro,1,Manual,69.88,Gasoline
+GasGas,EC 250,Motocross,1,Manual,50.6,Gasoline
+GasGas,EC 300,Motocross,1,Manual,57.83,Gasoline
+GasGas,EC 250F,Enduro,1,Manual,55.42,Gasoline
+GasGas,EC 300F,Enduro,1,Manual,62.65,Gasoline
+GasGas,SM 700,Supermoto,1,Manual,69.88,Gasoline
+Harley-Davidson,LiveWire,Cruiser,1,Automatic,168.67,Electric
+Honda,CT125,Trail,1,Automatic,6.51,Gasoline
+Honda,Super Cub,Standard,1,Automatic,3.13,Gasoline
+Husqvarna,Vitpilen 250,Naked,1,Manual,10.55,Gasoline
+Husqvarna,Svartpilen 250,Naked,1,Manual,10.55,Gasoline
+Husqvarna,Vitpilen 401,Naked,1,Manual,13.49,Gasoline
+Husqvarna,Svartpilen 401,Naked,1,Manual,13.98,Gasoline
+Husqvarna,FE 350,Enduro,1,Manual,20.24,Gasoline
+Husqvarna,TE 300i,Enduro,1,Manual,19.28,Gasoline
+Husqvarna,FE 501,Enduro,1,Manual,26.51,Gasoline
+Husqvarna,TE 501i,Enduro,1,Manual,25.54,Gasoline
+KTM,1290 Super Duke R,Naked,1,Manual,81.93,Gasoline
+Moto Morini,Seiemmezzo 6 ½,Naked,2,Manual,33.2,Gasoline
+Moto Morini,X-Cape,Adventure,2,Manual,34.7,Gasoline
+Suzuki,Hayabusa,Sport,2,Manual,81.45,Gasoline
+Triumph,Rocket 3,Cruiser,2,Manual,103.13,Gasoline
+Yamaha,MT-10,Naked streetfighter,1,Manual,67.47,Gasoline
+Bajaj,Pulsar 125,Street,1,Manual,3.28,Gasoline
+Bajaj,Pulsar 150,Street,1,Manual,4.1,Gasoline
+Bajaj,Pulsar NS200,Naked streetfighter,1,Manual,6.02,Gasoline
+Bajaj,Dominar 400,Street naked,1,Manual,9.59,Gasoline
+Bajaj,Avenger 220,Cruiser,2,Manual,5.45,Gasoline
+Bajaj,Platina 110,commuter,1,Manual,2.99,Gasoline
+Hero,Splendor Plus,commuter,1,Manual,2.8,Gasoline
+Hero,Passion Pro,commuter,1,Manual,3.08,Gasoline
+Hero,XPulse 200,Enduro,1,Manual,5.54,Gasoline
+Hero,XPulse 200T,Street,1,Manual,5.88,Gasoline
+Hero,Glamour 125,commuter,1,Manual,3.47,Gasoline
+Hero,HF Deluxe,commuter,1,Manual,2.46,Gasoline
+Jawa,Jawa,Cruiser,2,Manual,8.05,Gasoline
+Jawa,Forty Two,Roadster,2,Manual,8.05,Gasoline
+Jawa,Perak,Bobber,2,Manual,10.36,Gasoline
+TVS,Apache RTR 200 4V,Naked,2,Manual,6.17,Gasoline
+TVS,Apache RTR 200 4V FI,Naked,2,Manual,6.46,Gasoline
+TVS,Apache RTR 160 2V,Naked,2,Manual,4.8,Gasoline
+TVS,Ntorq 125,Scooter,2,Automatic,3.37,Gasoline
+TVS,Jupiter,Scooter,2,Automatic,3.0,Gasoline
+TVS,Sport 125,Standard,2,Manual,3.8,Gasoline
+TVS,Radeon,Standard,2,Manual,3.51,Gasoline
+Triton Electric Bikes,Artemis,Mountain bike,1,Automatic,12.05,Electric
+Apollo,Artemis,Hybrid bike,1,Automatic,7.23,Electric
+Hero Electric,Artemis,Electric scooter,1,Automatic,4.82,Electric
+Ampere,Artemis,Electric scooter,1,Automatic,3.86,Electric
+Peugeot,Django 125,Cruiser,2,Manual,5.54,Gasoline
+Peugeot,Django 300,Cruiser,2,Manual,6.99,Gasoline
+Peugeot,Metropolis 400,Scooter,3,Automatic,11.57,Gasoline
+Ontrack,Brutus Single Speed MTB 29,Mountain Bike,1,Automatic,0.69,Gasoline
+Derbi,STX 150,Street Bike,1,Manual,4.82,Gasoline
+Vmoto Soco,TC,Naked,2,Automatic,6.75,Electric
+Vmoto Soco,TC Max,Cafe racer,2,Automatic,7.71,Electric
+Vmoto Soco,TS Street Hunter,Streetfighter,2,Automatic,7.23,Electric
+Vmoto Soco,TC Wanderer,Scrambler,2,Automatic,6.27,Electric
+Italjet,Dragster 200,Naked,2,Automatic,39.95,Gasoline
+Sherco,SE 125 Factory 2T,Enduro,1,Manual,48.19,Gasoline
+Sherco,SE 250 Factory 2T,Enduro,1,Manual,56.39,Gasoline
+Sherco,SE 300 Factory 2T,Enduro,1,Manual,67.47,Gasoline
+Sherco,SEF 250i-S,Enduro,1,Automatic,55.42,Gasoline
+Sherco,SEF 300i-S,Enduro,1,Automatic,66.51,Gasoline
+Victory,Cross Country,Cruiser,2,Manual,72.29,Gasoline
+Victory,Judge,Cruiser,2,Manual,69.88,Gasoline
+Victory,Hammer,Cruiser,2,Manual,81.93,Gasoline
+Victory,Octane,Cruiser,2,Manual,60.24,Gasoline
+Victory,Vision,Touring,2,Manual,106.02,Gasoline
+Hanway,Furious 125,Street,2,Manual,4.82,Gasoline
+Hanway,Black Cafe 125,Cafe racer,2,Manual,5.06,Gasoline
+Hanway,Muscle 125,Cruiser,2,Manual,5.3,Gasoline
+Hanway,Scrambler 125,Scrambler,2,Manual,5.54,Gasoline
+Hanway,Raw 125,Naked,2,Manual,5.78,Gasoline
+Keeway,V302C,Retro,1,Manual,18.75,Gasoline
+Keeway,Vieste 300,Sport,1,Automatic,15.66,Gasoline
+Keeway,K-Light 250V,Sports Naked,1,Manual,15.42,Gasoline
+Keeway,K300 R,Sports,1,Manual,12.77,Gasoline
+Keeway,Sixties 300i,Cafe Racer,1,Automatic,15.9,Gasoline
+Keeway,SR125,Commuter,1,Automatic,5.78,Gasoline
+Jawa,Jawa 42,Cruiser,2,Manual,8.05,Gasoline
+Jawa,Jawa 42 Bobber,Bobber,2,Manual,8.87,Gasoline
+Jawa,Jawa Perak,Cruiser,2,Manual,10.36,Gasoline
+Lexmoto,LXR 125,Sports,2,Manual,7.95,Gasoline
+Lexmoto,ZSX 125,Naked,2,Manual,8.43,Gasoline
+Lexmoto,Milano 125,Scooter,2,Automatic,6.51,Gasoline
+Lexmoto,Vendetta 250,Cruiser,2,Manual,10.84,Gasoline
+Mash,Black Seven 125,Street,2,Manual,5.3,Gasoline
+Mash,Two Fifty,Scrambler,2,Manual,7.23,Gasoline
+Mash,Dirt Track 125,Dirt bike,2,Manual,4.82,Gasoline
+Mash,Five Hundred,Cafe racer,2,Manual,12.05,Gasoline
+Segway,Dirt eBike X260,Dirt bike,1,Automatic,16.87,Electric
+Arcfox,Alpha S,Sportbike,2,Automatic,6.75,Electric
+Hyosung,Aquila GV650,Cruiser,2,Manual,31.33,Gasoline
+Fantic,Caballero 125,Enduro,1,Manual,7.23,Gasoline
+FB Mondial,HPS 300,Scrambler,1,Manual,16.24,Gasoline
+FB Mondial,300 SuperSport,Cafe racer,1,Manual,20.24,Gasoline
+FB Mondial,125 SuperSport,Cafe racer,1,Manual,10.6,Gasoline
+Zero Motorcycles,Zero S,Street,1,Automatic,62.63,Electric
+Zero Motorcycles,Zero SR,Street,1,Automatic,77.08,Electric
+Zero Motorcycles,Zero SR/F,Street,1,Automatic,96.36,Electric
+Zero Motorcycles,Zero DS,Dual-sport,1,Automatic,81.9,Electric
+Zero Motorcycles,Zero FX,Off-road,1,Automatic,67.45,Electric
+Larry vs Harry,Bullitt,Cargo,1,Manual,6.99,Gasoline
+Aeon,Revo 300,Sport,2,Manual,5.06,Gasoline
+Aeon,Revo 125,Street,2,Manual,2.65,Gasoline
+Aeon,Neo 110,Classic,2,Manual,1.93,Gasoline
+Aeon,Mio 110,Scooter,2,Automatic,1.69,Gasoline
+Can-Am,Spyder RT,Cruiser,2,Manual,89.16,Gasoline
+Can-Am,Ryker,Roadster,2,Automatic,65.06,Gasoline
+Can-Am,F3,Cruiser,2,Manual,72.29,Gasoline
+Scomadi,TL125,Scooter,2,Automatic,4.24,Gasoline
+Scomadi,Sixty2,Cafe racer,2,Automatic,9.59,Gasoline
+Scomadi,TT125,Scrambler,2,Automatic,4.24,Gasoline
+Genuine Scooters,Buddy 50,Standard,1,Automatic,2.17,Gasoline
+Genuine Scooters,Buddy 125,Standard,2,Automatic,2.89,Gasoline
+Genuine Scooters,Buddy 170i,Standard,2,Automatic,3.86,Gasoline
+Genuine Scooters,Buddy KICK,Standard,2,Automatic,3.37,Gasoline
+Genuine Scooters,Hooligan 170i,Standard,2,Automatic,4.34,Gasoline
+Genuine Scooters,Roughhouse 50,Standard,1,Automatic,1.69,Gasoline
+Genuine Scooters,Roughhouse 50 SPORT,Standard,1,Automatic,1.93,Gasoline
+Genuine Scooters,Rattler 50,Standard,1,Automatic,1.45,Gasoline
+Genuine Scooters,Venture 50,Standard,1,Automatic,2.17,Gasoline
+UM Motorcycles,Renegade Commando,Cruiser,2,Manual,7.9,Gasoline
+UM Motorcycles,Renegade Sport S,Sport,2,Manual,7.57,Gasoline
+UM Motorcycles,Renegade Duty S,Cruiser,2,Manual,5.3,Gasoline
+UM Motorcycles,Renegade Duty Ace,Cruiser,2,Manual,4.34,Gasoline
+UM Motorcycles,Renegade Thor,Cruiser,2,Manual,23.61,Gasoline
+NIU,MQi GT,Scooter,2,Automatic,7.23,Electric
+NIU,NQi GTS,Scooter,2,Automatic,7.71,Electric
+NIU,MQi Plus,Scooter,2,Automatic,6.27,Electric
+NIU,NQi Sport,Scooter,2,Automatic,6.99,Electric
+NIU,BQi-C3 Pro,Bicycle,1,Automatic,6.27,Electric
+Sinnis,Apache 125,Street Bike,2,Automatic,5.78,Gasoline
+Sinnis,Meteor 125,Cruiser,2,Automatic,6.27,Gasoline
+Sinnis,City 125,Scooter,2,Automatic,4.82,Gasoline
+Sinnis,Terrain 125,Trail Bike,2,Automatic,6.75,Gasoline
+Sinnis,SM-XE 125,Street Bike,2,Manual,7.23,Gasoline
+SWM,Superdual T,Adventure,2,Manual,32.77,Gasoline
+SWM,RS 650,Naked,2,Manual,40.96,Gasoline
+SWM,Viale 650,Cruiser,2,Manual,37.59,Gasoline
+SWM,RACER 125,Street Bike,2,Automatic,5.78,Gasoline
+SWM,GRAN TURISMO 125,Cruiser,2,Automatic,6.27,Gasoline
+Super Soco,TC,Scooter,2,Automatic,6.75,Electric
+Super Soco,TC Max,Street Bike,2,Automatic,7.23,Electric
+Super Soco,TS Street Hunter,Street Bike,2,Automatic,8.67,Electric
+Super Soco,CUx,Scooter,2,Automatic,6.27,Electric
+Super Soco,CPx,Scooter,2,Automatic,6.75,Electric
+Royal Alloy,Interceptor 650,Cruiser,2,Manual,21.69,Gasoline
+Royal Alloy,Himalayan,Trail Bike,2,Manual,13.01,Gasoline
+Royal Alloy,Meteor 350,Cruiser,2,Manual,10.12,Gasoline
+Royal Alloy,CT 125,Scooter,2,Automatic,5.3,Gasoline
+Royal Alloy,Kent 125,Scooter,2,Automatic,4.82,Gasoline
+Benelli,Imperiale 400,Cruiser,2,Manual,11.32,Gasoline
+Benelli,Leoncino 250,Streetfighter,2,Manual,12.53,Gasoline
+Benelli,TRK 251,Adventure touring,2,Manual,14.41,Gasoline
+Benelli,TRK 502,Adventure touring,2,Manual,22.6,Gasoline
+Benelli,TNT 600i,Supersport,2,Manual,29.83,Gasoline
+Benelli,Leoncino 500,Streetfighter,2,Manual,26.99,Gasoline
+Benelli,502 C,Cruiser,2,Manual,28.19,Gasoline
+Benelli,TNT 600RR,Supersport,2,Manual,36.14,Gasoline
+AJS,Cadwell 125,Roadster,2,Manual,72.24,Gasoline
+AJS,Tempest Scrambler 125,Scrambler,2,Manual,74.65,Gasoline
+AJS,Tempest Roadster 125,Roadster,2,Manual,72.24,Gasoline
+Mutt Motorcycles,Akita 125,Cafe Racer,1,Manual,17.3,Gasoline
+Zontes,350R,Naked,2,Manual,15.66,Gasoline
+Zontes,350T,Adventure tourer,2,Manual,16.72,Gasoline
+Zontes,350X,Street scrambler,2,Manual,17.2,Gasoline
+Zontes,GK350,Cafe racer,2,Manual,17.69,Gasoline
+Mutt Motorcycles,Akita,Cafe racer,1,Manual,17.3,Gasoline
+Mutt Motorcycles,FSR,Scrambler,1,Manual,24.05,Gasoline
+Mutt Motorcycles,GT-SR,Cafe racer,1,Manual,26.46,Gasoline
+Mutt Motorcycles,GT-SS,Bobber,1,Manual,28.87,Gasoline
+Mutt Motorcycles,Hilts,Tracker,1,Manual,25.49,Gasoline
+Mutt Motorcycles,Mastiff,Cruiser,1,Manual,31.28,Gasoline
+Mutt Motorcycles,Mongrel,Scrambler,1,Manual,28.87,Gasoline
+Mutt Motorcycles,Razorback,Bobber,1,Manual,33.69,Gasoline
+Mutt Motorcycles,RS-13,Cafe racer,1,Manual,32.72,Gasoline
+Mutt Motorcycles,Sabbath,Cruiser,1,Manual,36.1,Gasoline
+Energica Motor Company,Ego,Naked,1,Automatic,101.93,Electric
+Energica Motor Company,Eva Ribelle,Roadster,2,Automatic,108.43,Electric
+Energica Motor Company,EsseEsse9,Cruiser,2,Automatic,120.48,Electric
+Energica Motor Company,EGO+,Naked,1,Automatic,114.46,Electric
+Energica Motor Company,Eva Ribelle RS,Roadster,2,Automatic,121.69,Electric
+Moto Morini,X-Cape,Adventure touring,2,Manual,34.7,Gasoline
+Moto Morini,Seiemmezzo 6 ½,Naked,2,Manual,33.2,Gasoline
